@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<validation filename="02-basic.pdf" datetime="2026-12-18 01:07:31">
+  <pdf> 
+    <report> 
+      <buildInformation> 
+        <releaseDetails id="validation-model-jakarta" version="1.30.4" buildDate="2026-11-09T13:32:00Z"/>  
+        <releaseDetails id="core-jakarta" version="1.30.4" buildDate="2026-11-09T13:10:00Z"/> 
+      </buildInformation>  
+      <jobs> 
+        <job> 
+          <item size="36639"> 
+            <name>02-basic.pdf</name> 
+          </item>  
+          <validationReport jobEndStatus="normal" profileName="PDF/A-3b validation profile" statement="PDF file is compliant with Validation Profile requirements." isCompliant="true"> 
+            <details passedRules="146" failedRules="0" passedChecks="3143" failedChecks="0"/> 
+          </validationReport>  
+          <duration start="1797556052165" finish="1797556055004">00:00:02.839</duration> 
+        </job> 
+      </jobs>  
+      <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0"> 
+        <validationReports compliant="1" nonCompliant="0" failedJobs="0">1</validationReports>  
+        <featureReports failedJobs="0">0</featureReports>  
+        <repairReports failedJobs="0">0</repairReports>  
+        <duration start="1797556055121" finish="1797556055129">00:00:00.008</duration> 
+      </batchSummary> 
+    </report>  
+    <info>
+      <signature>unknown</signature>
+      <duration unit="ms">3703</duration>
+    </info>
+    <summary status="valid"/>
+  </pdf>  
+  <xml>
+    <info>
+      <version>2</version>
+      <profile>urn:cen.eu:en16931:2017#compliant#urn:factur-x.eu:1p0:basic</profile>
+      <validator version="2.27.0"/>
+      <rules>
+        <fired>282</fired>
+        <failed>3</failed>
+      </rules>
+      <duration unit="ms">4196</duration>
+    </info>
+    <messages>
+      <notice type="27" location="/Q{urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100}CrossIndustryInvoice[1]" criterion="rsm:SupplyChainTradeTransaction/ram:ApplicableHeaderTradeAgreement/ram:BuyerReference[boolean(normalize-space(.))]">[BR-DE-15] Das Element "Buyer reference" (BT-10) muss übermittelt werden. ([ID BR-DE-15] from /xslt/XR_30/XRechnung-CII-validation.xsl)</notice>  
+      <notice type="27" location="/Q{urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100}CrossIndustryInvoice[1]/Q{urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100}ExchangedDocumentContext[1]" criterion="ram:GuidelineSpecifiedDocumentContextParameter/ram:ID = $XR-CIUS-ID or                     ram:GuidelineSpecifiedDocumentContextParameter/ram:ID = $XR-EXTENSION-ID or                     ram:GuidelineSpecifiedDocumentContextParameter/ram:ID = $XR-CVD-ID">[BR-DE-21] Das Element "Specification identifier" (BT-24) soll syntaktisch der Kennung des Standards XRechnung entsprechen. ([ID BR-DE-21] from /xslt/XR_30/XRechnung-CII-validation.xsl)</notice>  
+      <notice type="27" location="/Q{urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100}CrossIndustryInvoice[1]/Q{urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100}SupplyChainTradeTransaction[1]/Q{urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100}ApplicableHeaderTradeAgreement[1]/Q{urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100}SellerTradeParty[1]" criterion="ram:DefinedTradeContact">[BR-DE-2] Die Gruppe "SELLER CONTACT" (BG-6) muss übermittelt werden. ([ID BR-DE-2] from /xslt/XR_30/XRechnung-CII-validation.xsl)</notice> 
+    </messages>
+    <summary status="valid"/>
+  </xml>
+  <messages></messages>
+  <summary status="valid"/>
+</validation>
+

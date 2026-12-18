@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<validation filename="01-basic-wl.pdf" datetime="2026-12-18 01:07:22">
+  <pdf> 
+    <report> 
+      <buildInformation> 
+        <releaseDetails id="validation-model-jakarta" version="1.30.4" buildDate="2026-11-09T13:32:00Z"/>  
+        <releaseDetails id="core-jakarta" version="1.30.4" buildDate="2026-11-09T13:10:00Z"/> 
+      </buildInformation>  
+      <jobs> 
+        <job> 
+          <item size="36242"> 
+            <name>01-basic-wl.pdf</name> 
+          </item>  
+          <validationReport jobEndStatus="normal" profileName="PDF/A-3b validation profile" statement="PDF file is compliant with Validation Profile requirements." isCompliant="true"> 
+            <details passedRules="146" failedRules="0" passedChecks="3143" failedChecks="0"/> 
+          </validationReport>  
+          <duration start="1797556042745" finish="1797556045529">00:00:02.784</duration> 
+        </job> 
+      </jobs>  
+      <batchSummary totalJobs="1" failedToParse="0" encrypted="0" outOfMemory="0" veraExceptions="0"> 
+        <validationReports compliant="1" nonCompliant="0" failedJobs="0">1</validationReports>  
+        <featureReports failedJobs="0">0</featureReports>  
+        <repairReports failedJobs="0">0</repairReports>  
+        <duration start="1797556045628" finish="1797556045639">00:00:00.011</duration> 
+      </batchSummary> 
+    </report>  
+    <info>
+      <signature>unknown</signature>
+      <duration unit="ms">3736</duration>
+    </info>
+    <summary status="valid"/>
+  </pdf>  
+  <xml>
+    <info>
+      <version>2</version>
+      <profile>urn:factur-x.eu:1p0:basicwl</profile>
+      <validator version="2.27.0"/>
+      <rules>
+        <fired>75</fired>
+        <failed>0</failed>
+      </rules>
+      <duration unit="ms">3092</duration>
+    </info>
+    <summary status="valid"/>
+  </xml>
+  <summary status="valid"/>
+</validation>
+

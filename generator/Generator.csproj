@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Commercial package: add the folder that holds your copy as a NuGet source. -->
+    <PackageReference Include="Tallyprint.FacturX" Version="2.0.0" />
+  </ItemGroup>
+</Project>

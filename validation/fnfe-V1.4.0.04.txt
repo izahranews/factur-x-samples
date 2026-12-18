@@ -1,0 +1,19 @@
+Official FNFE schematrons V1.4.0.04 (2026-09-04), Factur-X 1.09.2 rules, run with Saxon-HE 12.5 on 2026-12-18.
+Script: tools/check-fnfe.sh of Tallyprint.FacturX 2.0.0. FAIL = a rule flagged fatal or error.
+
+ok    01-basic-wl  BR-FR-Flux2-Schematron-CII
+ok    01-basic-wl  FACTUR-X_BASIC-WL
+ok    02-basic  BR-FR-Flux2-Schematron-CII
+ok    03-en16931  BR-FR-Flux2-Schematron-CII
+ok    03-en16931  FACTUR-X_EN16931
+ok    04-credit-note  BR-FR-Flux2-Schematron-CII
+ok    04-credit-note  FACTUR-X_EN16931
+ok    05-exempt  BR-FR-Flux2-Schematron-CII
+ok    05-exempt  FACTUR-X_EN16931
+ok    06-already-paid  BR-FR-Flux2-Schematron-CII
+ok    06-already-paid  FACTUR-X_EN16931
+ok    07-reverse-charge  BR-FR-Flux2-Schematron-CII
+ok    07-reverse-charge  FACTUR-X_EN16931
+ok    08-intra-community-supply  BR-FR-Flux2-Schematron-CII
+ok    08-intra-community-supply  FACTUR-X_EN16931
+FNFE V1.4.0.04: 15 checks, 0 failed.
